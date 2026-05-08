@@ -11,8 +11,8 @@ repositories {
 }
 
 dependencies {
-    compileOnly("jakarta.servlet:jakarta.servlet-api:6.0.0")
-    implementation("org.thymeleaf:thymeleaf:3.1.2.RELEASE")
+    compileOnly("javax.servlet:javax.servlet-api:4.0.1")
+    implementation("org.thymeleaf:thymeleaf:3.0.15.RELEASE")
 }
 
 java {
