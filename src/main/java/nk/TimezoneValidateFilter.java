@@ -21,6 +21,9 @@ public class TimezoneValidateFilter implements javax.servlet.Filter {
         HttpServletResponse resp = (HttpServletResponse) response;
 
         String timezone = req.getParameter("timezone");
+        if (timezone != null) {
+            timezone = timezone.replace(" ", "+");
+        }
 
         if (timezone != null && !timezone.isEmpty() && !isValidTimezone(timezone)) {
             resp.setStatus(HttpServletResponse.SC_BAD_REQUEST);

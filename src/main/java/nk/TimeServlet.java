@@ -36,6 +36,9 @@ public class TimeServlet extends HttpServlet {
     @Override
     protected void doGet(HttpServletRequest req, HttpServletResponse resp) throws ServletException, IOException {
         String timezone = req.getParameter("timezone");
+        if (timezone != null) {
+            timezone = timezone.replace(" ", "+");
+        }
         boolean saveCookie = false;
 
         if (timezone != null && !timezone.isEmpty()) {
