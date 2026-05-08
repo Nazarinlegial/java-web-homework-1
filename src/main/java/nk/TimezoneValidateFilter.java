@@ -1,8 +1,6 @@
 package nk;
 
-import jakarta.servlet.Filter;
 import jakarta.servlet.FilterChain;
-import jakarta.servlet.FilterConfig;
 import jakarta.servlet.ServletException;
 import jakarta.servlet.ServletRequest;
 import jakarta.servlet.ServletResponse;
@@ -14,11 +12,7 @@ import java.io.IOException;
 import java.util.TimeZone;
 
 @WebFilter("/time")
-public class TimezoneValidateFilter implements Filter {
-
-    @Override
-    public void init(FilterConfig filterConfig) throws ServletException {
-    }
+public class TimezoneValidateFilter implements jakarta.servlet.Filter {
 
     @Override
     public void doFilter(ServletRequest request, ServletResponse response, FilterChain chain)
@@ -51,7 +45,4 @@ public class TimezoneValidateFilter implements Filter {
         return tz.getID().equals(timezone);
     }
 
-    @Override
-    public void destroy() {
-    }
 }
