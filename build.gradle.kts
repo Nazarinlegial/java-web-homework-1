@@ -11,7 +11,7 @@ repositories {
 }
 
 dependencies {
-    compileOnly("jakarta.servlet:jakarta.servlet-api:6.0.0")
+    compileOnly("javax.servlet:javax.servlet-api:4.0.1")
 }
 
 java {
